@@ -17,7 +17,7 @@ Docker: `docker build -t kb-sync . && docker run --rm -e API_KEY=... kb-sync mai
 
 ## Daily job
 GitHub Actions, 02:17 UTC. Add the repo secret `API_KEY`.
-Logs and `last_run.json` artifact: TODO paste your Actions URL
+Logs and `last_run.json` artifact: https://github.com/Blaser69/kb-sync-7f3a/actions/runs/52332238346
 
 ## Sample answer
-TODO add `docs/screenshot.png`
+![Sample answer](docs/screenshot.png)
